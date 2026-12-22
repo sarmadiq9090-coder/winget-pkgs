@@ -11,7 +11,7 @@ Author: Sarmad
 PackageName: InstaFind
 PackageUrl: https://github.com/sarmadiq9090-coder/arabic-file-search
 License: MIT
-LicenseUrl: https://github.com/sarmadiq9090-coder/arabic-file-search/blob/main/LICENSE
+LicenseUrl: https://github.com/sarmadiq9090-coder/arabic-file-search/blob/v0.6.1/LICENSE
 Copyright: "Copyright (c) 2026 Saif Second"
 ShortDescription: "Instant file search for Windows, in Arabic and English, even inside documents."
 Description: |-
